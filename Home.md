@@ -8,8 +8,8 @@ disk size = 30gb
 
 2 network connection = bridged + bridged
 
-default boot pfsense
-![asd](http://s8.postimg.org/gp31a19k3/Screenshot_000033.jpg)
+default boot pfsense  
+![Tela de boot do pfSense](http://i.imgur.com/pnUaKE9.jpg)
 
 
 tecla i
