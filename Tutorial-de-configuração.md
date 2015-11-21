@@ -92,18 +92,19 @@ http://i.imgur.com/XMVL4Lp.jpg
 dê reload para aplicar as mudanças, pode demorar um pouco  
 ao terminar, siga para o pfSense webConfigurator  
 http://imgur.com/4WAsZM2
-
-vá para a página de configuração da WAN
+ 
+vá para a página de configuração da WAN  
 http://i.imgur.com/6uT6oiX.jpg
 
 salve a página do jeito que ela estiver, e clique em Apply Changes  
 http://i.imgur.com/gjesqVb.jpg
 
-## Instalação do FreeRadius
+## Instalação do FreeRadius  
 
-agora, em System > Packages
+agora, em System > Packages  
 http://imgur.com/vSJFIQm
 
 na aba Available Packages encontre o freeradius2 e o instale, clicando no botão da direita  
 http://i.imgur.com/L7ZBttD.jpg
 
+13:32 vum_RNw8U8w   
