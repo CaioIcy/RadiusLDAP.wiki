@@ -11,11 +11,3 @@ Preencha as informações de acordo, e para método escolha _internal certificat
 
 Para exportar o certificado basta escolher o botão na direita:  
 ![](http://i.imgur.com/OQzv2CW.jpg)  
-
----
-## Criando um certificado
-
-Na aba _Certificates_ clique no botão à direita para criar um certificado:  
-![](http://i.imgur.com/LnfH0pv.jpg)
-
-
