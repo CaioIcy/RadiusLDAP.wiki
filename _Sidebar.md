@@ -6,4 +6,4 @@
     * [Instalação pfSense](https://github.com/CaioIcy/RadiusLDAP/wiki/Tutorial:-Instala%C3%A7%C3%A3o-pfSense)
     * [Configuração pfSense](https://github.com/CaioIcy/RadiusLDAP/wiki/Tutorial:-Configura%C3%A7%C3%A3o-pfSense)
     * [Configuração FreeRADIUS](https://github.com/CaioIcy/RadiusLDAP/wiki/Tutorial:-Configura%C3%A7%C3%A3o-FreeRADIUS)
-    * [...]()
+    * [Configuração de certificados](https://github.com/CaioIcy/RadiusLDAP/wiki/Tutorial:-Configura%C3%A7%C3%A3o-de-certificados)
