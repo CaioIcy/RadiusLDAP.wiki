@@ -40,5 +40,3 @@ Em `Status > Services`:
 Aqui é possível ver o status de cada serviço rodando no pfSense, incluindo o nosso serviço do FreeRADIUS `radiusd`:  
 ![](http://i.imgur.com/x4nhcXi.jpg)  
 
----
-vum_RNw8U8w   
