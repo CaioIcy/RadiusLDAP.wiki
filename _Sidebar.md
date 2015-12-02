@@ -1,7 +1,8 @@
 * [Home](https://github.com/CaioIcy/RadiusLDAP/wiki)
 * [Pesquisa sobre LDAP](https://github.com/CaioIcy/RadiusLDAP/wiki/LDAP)
 * [Pesquisa sobre Radius](https://github.com/CaioIcy/RadiusLDAP/wiki/Radius)
-* Tutorial de configuração
+* __Tutorial de configuração__
+    * [Instalação]
 * __Tutorial de configuração com PfSense__
     * [Introdução](https://github.com/CaioIcy/RadiusLDAP/wiki/Tutorial:-Introdu%C3%A7%C3%A3o)
     * [Instalação pfSense](https://github.com/CaioIcy/RadiusLDAP/wiki/Tutorial:-Instala%C3%A7%C3%A3o-pfSense)
