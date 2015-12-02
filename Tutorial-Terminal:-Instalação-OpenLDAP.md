@@ -1,13 +1,13 @@
 # Instalação
 
-```
+```ruby
 $ apt-get update
 $ apt-get install slapd ldap-utils
 ```
 
 Após a completar a instalação, deve ser verificado se a instalação esta íntegra com o comando a seguir. A saída do comando deve retornar algumas configurações do LDAP.  
 
-```
+```ruby
 $ ldapsearch -Y EXTERNAL -H ldapi:// -b cn=config
 ```
 
@@ -15,7 +15,7 @@ $ ldapsearch -Y EXTERNAL -H ldapi:// -b cn=config
 
 Reconfigurar o slapd com os dados do domínio, com o comando:  
 
-```
+```ruby
 $ dpkg-reconfigure slapd
 ```
 
@@ -32,6 +32,6 @@ Opções da configuração:
 
 
 Para testarmos se a configuração teve exito, vamos fazer uma pesquisa rápida. A saída deste comando te dará certeza se está funcionando ou não:  
-```
+```ruby
 $ ldapsearch -x -b dc=example,dc=com
 ```
