@@ -18,9 +18,9 @@ RADIUS (Remote Authentication Dial in User Service) é um protocolo de rede - si
 * Adaptável à maioria dos sitemas de segurança;
 * Viável com qualquer dispositivo de comunicação que suporta o protocolo cliente RADIUS;
 
-A arquitetura cliente-servidor RADIUS  provê uma solução aberta e escalável que é amplamente suportado por um grande comunidade. Pode ser facilmente modificado para se encaixar na variedade de situações. Clientes podem modificar o servidor de autenticação baseado em RADIUS para trabalhar com um número grande de sistemas de segurança no mercado. Servidores RADIUS  trabalham com qualquer dispositivos de comunicaçao que suporta o protocolo cliente RADIUS.
+A arquitetura cliente-servidor RADIUS  provê uma solução aberta e escalável que é amplamente suportado por um grande comunidade. Pode ser facilmente modificado para se encaixar na variedade de situações. Clientes podem modificar o servidor de autenticação baseado em RADIUS para trabalhar com um número grande de sistemas de segurança no mercado. Servidores RADIUS  trabalham com qualquer dispositivos de comunicação que suporta o protocolo cliente RADIUS.
 
-Além disso, a flexibilidade dos mecanismos de autenticação RADIUS permite um organização manter qualquer investimento que eles devem ter feito em um tecnologia de segurança existente: clientes podem modificar o servidor RADIUS para executar juntamente com qualquer tipo de tecnologia de segurança. Os mecanismos de autenticação de flexibilidade inerente ao servidor RADIUS facilita sua integração com sistemas legados e sistemas existentes quando necessário.
+Além disso, a flexibilidade dos mecanismos de autenticação RADIUS permite uma organização manter qualquer investimento que eles devem ter feito em um tecnologia de segurança existente: clientes podem modificar o servidor RADIUS para executar juntamente com qualquer tipo de tecnologia de segurança. Os mecanismos de autenticação de flexibilidade inerente ao servidor RADIUS facilita sua integração com sistemas legados e sistemas existentes quando necessário.
 
 Outra vantagem da arquitetura RADIUS é que qualquer componente de sistema de sgurança que suporta o protocolo RADIUS pode derivar autenticação e autorização do servidor central RADIUS. Alternativamente, o servidor central pode integrar com mecanismo de autenticação separado.
 
