@@ -7,7 +7,7 @@
     * [Instalação FreeRadius](https://github.com/CaioIcy/RadiusLDAP/wiki/Tutorial-Terminal:-Instala%C3%A7%C3%A3o-FreeRadius)
     * [Testando Autenticação](https://github.com/CaioIcy/RadiusLDAP/wiki/Tutorial-Terminal:-Testando-Autentica%C3%A7%C3%A3o)
     * [Configuração AP](https://github.com/CaioIcy/RadiusLDAP/wiki/Tutorial-Terminal:-Configurando-AP-%28Access-Point%29)
-* __Tutorial de configuração com PfSense__
+* __Tutorial de configuração com pfSense__
     * [Introdução](https://github.com/CaioIcy/RadiusLDAP/wiki/Tutorial-pfSense:-Introdu%C3%A7%C3%A3o)
     * [Instalação pfSense](https://github.com/CaioIcy/RadiusLDAP/wiki/Tutorial-pfSense:-Instala%C3%A7%C3%A3o-pfSense)
     * [Configuração pfSense](https://github.com/CaioIcy/RadiusLDAP/wiki/Tutorial-pfSense:-Configura%C3%A7%C3%A3o-pfSense)
