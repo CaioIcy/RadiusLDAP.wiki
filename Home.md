@@ -14,3 +14,5 @@ O conteúdo desta wiki pode ser acessado pela **barra lateral**.
 * Tiago Alves
 
 ---
+
+A apresentação feita em sala de aula está disponível no repositório: [AQUI](https://github.com/CaioIcy/RadiusLDAP/raw/master/apresentacao_3_12_2015.pdf).
